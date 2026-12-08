@@ -6,3 +6,13 @@ export_presets.cfg
 # PyCharm и временные файлы
 .idea/
 all_code.txt
+.env
+.venv/
+venv/
+__pycache__/
+.backups/
+logs/
+reports/
+tasks.txt
+PROJECT_CONTEXT.txt
+*.zip
