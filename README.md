@@ -56,3 +56,25 @@ chaosvaletest/
 1. Установите **Godot Engine 4.3+** (проект настроен с поддержкой **Jolt Physics** и рендерера `GL Compatibility`).
 2. Откройте Godot Project Manager, нажмите **Import** и выберите `project.godot`.
 3. Нажмите **F5** для запуска главной сцены.
+
+## 📂 Архитектура проекта
+
+```text
+chaosvaletest/
+├── Testvale/
+├── arena.tscn
+├── arena_world.gd
+├── chunk.gd
+├── combat_arena.gd
+├── damage_popup_3d.gd
+├── hud.gd
+├── icon.svg
+├── icon.svg.import
+├── knight_rig_3d.gd
+├── main.tscn
+├── movement.gd
+├── player.gd
+├── project.godot
+├── README.md
+└── world.gd
+```

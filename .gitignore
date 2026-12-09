@@ -16,3 +16,10 @@ reports/
 tasks.txt
 PROJECT_CONTEXT.txt
 *.zip
+*.uid
+*.bak
+*.db
+ALL_CODE.txt
+study_code.txt
+xyita.html
+affff.html
